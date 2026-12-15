@@ -4,6 +4,8 @@ Online menu for The Lobby, hosted with GitHub Pages. Plain HTML, CSS and JavaScr
 
 Live at: https://misiane.github.io/lmh-menu/
 
+Created by Edriane Mina, MIS Staff - Le Monet Hotel.
+
 ## How it works
 
 - Each menu page is an image in `img/` (`page-01.webp` to `page-14.webp`), so the page looks exactly like the printed menu.
