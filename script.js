@@ -1,3 +1,5 @@
+// Created by Edriane Mina, MIS Staff - Le Monet Hotel
+
 (function () {
   'use strict';
 
