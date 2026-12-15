@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Lobby Menu · Le Monet Hotel</title>
+  <meta name="description" content="The Lobby menu at Le Monet Hotel: soups, salads, mains, breakfast, desserts and drinks.">
+  <meta name="theme-color" content="#9bafa2">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Lobby Menu · Le Monet Hotel">
+  <meta property="og:description" content="Soups, salads, mains, breakfast, desserts and drinks.">
+  <meta property="og:image" content="https://misiane.github.io/lmh-menu/img/page-02.webp">
+  <script>
+    /* Set the saved view before first paint so there is no flash. Defaults to flip. */
+    (function () {
+      var m = 'flip';
+      try { m = localStorage.getItem('lmh-mode') || 'flip'; } catch (e) {}
+      document.documentElement.setAttribute('data-mode', m === 'scroll' ? 'scroll' : 'flip');
+    })();
+  </script>
+  <noscript><style>.nav, .modes { display: none; }</style></noscript>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="bar">
+    <h1>The Lobby <small>Le Monet Hotel</small></h1>
+    <div class="modes" role="group" aria-label="View mode">
+      <button type="button" data-view="flip" aria-pressed="true">Flip</button>
+      <button type="button" data-view="scroll" aria-pressed="false">Scroll</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <div id="book">
+      <figure class="page" data-title="Cover"><img src="img/page-01.webp" width="1600" height="2071" alt="The Lobby, Le Monet Hotel: menu cover" fetchpriority="high" decoding="async"></figure>
+      <figure class="page" data-title="Soup &amp; Salad"><img src="img/page-02.webp" width="1600" height="2071" alt="Menu page 2: Soup and Salad" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Appetizers"><img src="img/page-03.webp" width="1600" height="2071" alt="Menu page 3: Appetizers" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Sandwiches &amp; Pasta"><img src="img/page-04.webp" width="1600" height="2071" alt="Menu page 4: Sandwiches and Pasta" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Mains &amp; Asian"><img src="img/page-05.webp" width="1600" height="2071" alt="Menu page 5: Mains, Japanese and Korean" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Traditional &amp; Extras"><img src="img/page-06.webp" width="1600" height="2071" alt="Menu page 6: Traditional dishes and extras" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Desserts &amp; Tea"><img src="img/page-07.webp" width="1600" height="2071" alt="Menu page 7: Desserts, Afternoon Tea, Turon and Champorado" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Breakfast (1 of 2)"><img src="img/page-08.webp" width="1600" height="2071" alt="Menu page 8: All Day Breakfast" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Breakfast (2 of 2)"><img src="img/page-09.webp" width="1600" height="2071" alt="Menu page 9: All Day Breakfast sets B and C, and extras" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Graze &amp; Goat Pie"><img src="img/page-10.webp" width="1600" height="2071" alt="Menu page 10: The Graze Experience and Goat Pie" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Sisig Treat"><img src="img/page-11.webp" width="1600" height="2071" alt="Menu page 11: The Ultimate Sisig Treat" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Alcoholic Drinks"><img src="img/page-12.webp" width="1600" height="2071" alt="Menu page 12: Beverages, cocktails, beer and spirits" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Non-Alcoholic"><img src="img/page-13.webp" width="1600" height="2071" alt="Menu page 13: Non-alcoholic beverages" loading="lazy" decoding="async"></figure>
+      <figure class="page" data-title="Contact"><img src="img/page-14.webp" width="1600" height="2071" alt="Contact details: 0917 526 7049, (074) 300 6525, Facebook /LeMonetHotel, Instagram @lemonet_hotel" loading="lazy" decoding="async"></figure>
+    </div>
+    <p class="hint" id="hint" hidden>Swipe to turn pages · Pinch to zoom</p>
+  </main>
+
+  <nav class="nav" aria-label="Menu pages">
+    <button type="button" class="arrow" id="prev" aria-label="Previous page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <label class="jump">
+      <span class="sr-only">Jump to section</span>
+      <select id="jump"></select>
+    </label>
+    <span class="count" id="count" aria-live="polite">1 / 14</span>
+    <button type="button" class="arrow" id="next" aria-label="Next page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
